@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\KatPC\Desktop\proyectos\ANBOTO-SPORTS\ANBOTO-SPORTS\anbotofront\windows\flutter\ephemeral\cpp_client_wrapper\core_implementations.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\KatPC\Desktop\proyectos\ANBOTO-SPORTS\ANBOTO-SPORTS\anbotofront\windows\flutter\ephemeral\cpp_client_wrapper\standard_codec.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\KatPC\Desktop\proyectos\ANBOTO-SPORTS\ANBOTO-SPORTS\anbotofront\windows\flutter\ephemeral\cpp_client_wrapper\flutter_engine.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\KatPC\Desktop\proyectos\ANBOTO-SPORTS\ANBOTO-SPORTS\anbotofront\windows\flutter\ephemeral\cpp_client_wrapper\flutter_view_controller.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\KatPC\Desktop\proyectos\ANBOTO-SPORTS\ANBOTO-SPORTS\anbotofront\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{96719D3F-33E5-36E0-96F7-31AE63775562}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{78D50071-938A-3064-805C-6C6672533444}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

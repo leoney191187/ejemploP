@@ -1,0 +1,1 @@
+ C:\\Users\\KatPC\\Desktop\\proyectos\\ANBOTO-SPORTS\\ANBOTO-SPORTS\\anbotofront\\.dart_tool\\flutter_build\\38f33ef37cd494914a438a7d46fbee53\\native_assets.yaml: 

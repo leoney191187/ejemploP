@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\KatPC\Desktop\proyectos\ANBOTO-SPORTS\ANBOTO-SPORTS\anbotofront\build\windows\x64\CMakeFiles\5468c08acc3e024af4c928f62f12561b\flutter_windows.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\KatPC\Desktop\proyectos\ANBOTO-SPORTS\ANBOTO-SPORTS\anbotofront\build\windows\x64\CMakeFiles\495ff36f6cde3b9e0ffcb4c91efa6740\flutter_assemble.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\KatPC\Desktop\proyectos\ANBOTO-SPORTS\ANBOTO-SPORTS\anbotofront\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\KatPC\Desktop\proyectos\ANBOTO-SPORTS\ANBOTO-SPORTS\anbotofront\build\windows\x64\flutter\CMakeFiles\flutter_assemble" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{96719D3F-33E5-36E0-96F7-31AE63775562}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
